@@ -77,3 +77,4 @@ Command | Permission | Meaning
 /f version |	factions.version	| Show the version string for FactionsUUID.
 /f warp [warp] [password] |	factions.warp |	To go a warp, password optional. Opens GUI if no warp defined.
 /f warunclaimall	| factions.managewarzone |	Unclaim all warzone claims.
+/f near | factions.near | Show nearby faction members
