@@ -10,4 +10,5 @@
 * [Developer Help](https://github.com/drtshock/Factions/wiki/Developer-Help)
 
 [![Discord](https://imgur.com/MFRRBn4.png)](https://discord.gg/FfAz3eE)
+
 Please edit anything on these pages that may be wrong or if it's missing something. Thanks!
