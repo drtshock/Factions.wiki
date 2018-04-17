@@ -1,6 +1,7 @@
+## Pages
 * [Commands and Permissions](https://github.com/drtshock/Factions/wiki/Commands)
-* [x] [/f perm](https://github.com/drtshock/Factions/wiki/f-perm)
-* [x] [Placeholders](https://github.com/drtshock/Factions/wiki/Placeholders)
+* [/f perm](https://github.com/drtshock/Factions/wiki/f-perm)
+* [Placeholders](https://github.com/drtshock/Factions/wiki/Placeholders)
 * [Scoreboards](https://github.com/drtshock/Factions/wiki/Scoreboard)
 * [Lang.yml file](https://github.com/drtshock/Factions/wiki/lang.yml-file)
 * [Definitions](https://github.com/drtshock/Factions/wiki/Definitions)
