@@ -2,7 +2,7 @@
 * [Commands and Permissions](https://github.com/drtshock/Factions/wiki/Commands)
 * [/f perm](https://github.com/drtshock/Factions/wiki/f-perm)
 * [Placeholders](https://github.com/drtshock/Factions/wiki/Placeholders)
-* [Scoreboards](https://github.com/drtshock/Factions/wiki/Scoreboard)
+* [Scoreboard](https://github.com/drtshock/Factions/wiki/Scoreboard)
 * [Lang.yml file](https://github.com/drtshock/Factions/wiki/lang.yml-file)
 * [Definitions](https://github.com/drtshock/Factions/wiki/Definitions)
 * [Faction Warps](https://github.com/drtshock/Factions/wiki/Faction-Warps)
