@@ -1,1 +1,1 @@
-If the Wiki doesn't answer your question(s), feel free to join our [Discord server](https://discord.gg/FfAz3eE) for assistance!
+If the wiki doesn't answer your question(s), feel free to join our [Discord server](https://discord.gg/FfAz3eE) for assistance!
