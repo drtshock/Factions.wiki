@@ -1,5 +1,5 @@
 ## Enabling the scoreboard
-In the config.yml, go to the `scoreboard` section. In there, there will be two parts: f-info and the default scoreboard. The f-info variable is when you walk into a faction's territory, it will show you information about that faction. To enable it, set `finfo-enabled:` to `true`.
+In the config.yml, go to the `scoreboard` section. In there, there will be two parts: f-info and the default scoreboard. The f-info variable is when you walk into a faction's territory and it gives you information about that faction. To enable it, set `finfo-enabled:` to `true`.
 
 ```yaml
   finfo-enabled: false
