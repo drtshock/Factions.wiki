@@ -1,4 +1,5 @@
 ## Pages
+* [Home](https://github.com/drtshock/Factions/wiki)
 * [Commands and Permissions](https://github.com/drtshock/Factions/wiki/Commands)
 * [/f perm](https://github.com/drtshock/Factions/wiki/f-perm)
 * [Placeholders](https://github.com/drtshock/Factions/wiki/Placeholders)
