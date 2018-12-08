@@ -22,6 +22,6 @@ Make sure you have PlaceholderAPI installed, otherwise this will not work. After
 ### How do I claim Safezone and Warzone areas?
 To claim land for the Warzone and Safezone, you need to execute the following command:
 
-`/f claim <radius> [Warzone/Safezone]`
+`/f claim (radius) <warzone/safezone>`
 
 Provided they have the necessary permissions to do so.
