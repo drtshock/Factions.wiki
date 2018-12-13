@@ -1,4 +1,4 @@
-We hook into the plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to allow you to hook Factions info into other plugins. Support was added on [Jan 4 '17](https://github.com/drtshock/Factions/commit/e343ac69fa9b88edce0148ac0ac095af94584638).
+We hook into the plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to allow you to hook Factions info into other plugins. Support was added on [Jan 4 '18](https://github.com/drtshock/Factions/commit/e343ac69fa9b88edce0148ac0ac095af94584638).
 
 ## Internal Placeholders
 Spots that you can use placeholders from other plugins in FactionsUUID text:
