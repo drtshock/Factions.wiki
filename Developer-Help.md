@@ -10,7 +10,7 @@
 
 ```        
 <dependency>
-  <groupId>com.massivecraft</groupId>
+  <groupId>com.drtshock</groupId>
   <artifactId>PlayerVaultsX</artifactId>
   <version>4.1.0</version>
   <scope>provided</scope>
