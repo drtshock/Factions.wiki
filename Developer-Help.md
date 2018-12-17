@@ -10,21 +10,64 @@
 
 ```        
 <dependency>
-  <groupId>com.drtshock</groupId>
-  <artifactId>PlayerVaultsX</artifactId>
-  <version>4.1.0</version>
+  <groupId>com.massivecraft</groupId>
+  <artifactId>Factions</artifactId>
+  <version>1.6.9.5-U0.2.1-SNAPSHOT</version>
   <scope>provided</scope>
 </dependency>
 ```
 ### Hooking
-Your **plugin.yml** should either depend or softdepend on `PlayerVaults` to make sure it always loads AFTER PlayerVaults does.
+Your **plugin.yml** should either depend or softdepend on Factions to make sure it always loads AFTER Factions does.
 ```
-softdepend: [PlayerVaults]
+softdepend: [Factions]
 ```
 
 ```java
-Plugin playervaults = getServer().getPluginManager().getPlugin("PlayerVaults");
-if (playervaults != null && playervaults.isEnabled()) {
-    // PlayerVaultsX was found, you can hook into it later.
+Plugin factions = getServer().getPluginManager().getPlugin("Factions");
+if (factions != null && factions.isEnabled()) {
+    // Factions was found, you can hook into it later.
 }
+```
+
+## FLocation
+FLocation is a Chunk wrapper. If you ever want to deal with the map, claimed land, or something similar, you'll need to convert a Location or Chunk into an FLocation, both of which are super easy :)
+
+**Getting from a Bukkit Location.**
+```java
+FLocation flocation = new FLocation(Location);
+```
+
+**Getting from a Chunk**
+```java
+FLocation flocation = new FLocation(chunk.getWorld().getName(), chunk.getX(), chunk.getZ());
+```
+
+## FPlayers
+There is always **1** FPlayer object for each player that's been on the server, including online ones. It's very easy to get the associated FPlayer if you already have the Bukkit Player or their UUID.
+
+**By Bukkit Player**
+```java
+FPlayer fplayer = FPlayers.getInstance().getByPlayer(Player);
+```
+
+**By UUID**
+```java
+FPlayer fplayer = FPlayers.getInstance().getById(uuid.toString());
+```
+**Get Role**
+```java
+Role fplayerRole = fplayer.getRole();
+``` 
+
+## Factions
+There are multiple ways you can get a Faction.
+
+**Most common is by name**
+```java
+Faction faction = Factions.getInstance().getFactionById("name");
+```
+
+If you have a FLocation, you can get the Faction that owns it (including Wilderness, Warzone, and Safezone)
+```java
+Faction faction = Board.getInstance().getFactionAt(FLocation);
 ```
