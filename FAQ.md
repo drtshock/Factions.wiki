@@ -10,7 +10,7 @@ No, it does not need MassiveCore
 ### Faction names don't show up in the chat
 Alright, first off you need a chat plugin. We recommend [EssentialsX](https://github.com/EssentialsX/Essentials) since it is free and very active. Usually, FactionsUUID automatically adds your faction at the end of the chat for you, but using the variable [FACTION] should make it work. If that doesn't work, here is an alternative solution.
 
-If you have access to any chat-formatting plugin, such as DeluxeChat or ChatControl, check to see if it has [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. If so, download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and add the following line to the appropriate spots in your chat plugin. It should be put in the message format for players.
+If you have access to any chat-formatting plugin, such as DeluxeChat or ChatControl, check to see if it has [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. If so, download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and add the following line to the appropriate spots in your chat plugin. It should be put in the message format section for players.
 
 ```%rel_factionsuuid_relation_color%%factionsuuid_player_role%%factionsuuid_faction_name%```
 
