@@ -1,4 +1,6 @@
-## Welcome to the FactionsUUID Wiki!
+![](https://i.imgur.com/CTntpYP.png)
+***
+
 Here is a list of pages that could help you set up the configuration files, or just to find information!
 
 ## Help Guides
