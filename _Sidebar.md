@@ -14,4 +14,4 @@
 * [Development](https://github.com/drtshock/Factions/wiki/Developer-Help)
   * [Faction Upgrades](https://github.com/drtshock/Factions/wiki/Faction-Upgrades-API)
 
-[![Discord](https://discordapp.com/assets/bb408e0343ddedc0967f246f7e89cebf.svg)](https://discord.gg/FfAz3eE)
+[![Discord](https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg)](https://discord.gg/FfAz3eE)
