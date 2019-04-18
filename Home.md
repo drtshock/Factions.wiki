@@ -1,7 +1,8 @@
 ![](https://i.imgur.com/CTntpYP.png)
-***
 
-Here is a list of pages that could help you set up the configuration files, or just to find information!
+Welcome to the FactionsUUID Wiki, here you will find information on how to install, setup, customize and develop FUUID
+
+***
 
 ## Help Guides
 - [x] [Commands and Permissions](https://github.com/drtshock/Factions/wiki/Commands)
