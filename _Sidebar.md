@@ -7,7 +7,7 @@
 * [Definitions](https://github.com/drtshock/Factions/wiki/Definitions)
 * [FAQ](https://github.com/drtshock/Factions/wiki/FAQ)
 ### Features
-* [/f perm](https://github.com/drtshock/Factions/wiki/f-perm)
+* [Faction Perms](https://github.com/drtshock/Factions/wiki/Faction-Perms)
 * [Faction Warps](https://github.com/drtshock/Factions/wiki/Faction-Warps)
 * [Scoreboard](https://github.com/drtshock/Factions/wiki/Scoreboard)
 ### Developer
