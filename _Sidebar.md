@@ -18,3 +18,4 @@
 ***
 
 [![Discord](https://discordapp.com/assets/e4923594e694a21542a489471ecffa50.svg)](https://discord.gg/FfAz3eE)
+[![Build Status](https://ci.ender.zone/job/FactionsUUID/badge/icon?style=flat-square)](https://ci.ender.zone/job/FactionsUUID/)
