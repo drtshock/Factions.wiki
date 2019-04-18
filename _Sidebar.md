@@ -1,6 +1,6 @@
 ## Content
+* [**Home**](https://github.com/drtshock/Factions/wiki)
 ### Setup
-* [Home](https://github.com/drtshock/Factions/wiki)
 * [Commands and Permissions](https://github.com/drtshock/Factions/wiki/Commands)
 * [Placeholders](https://github.com/drtshock/Factions/wiki/Placeholders)
 * [Lang.yml file](https://github.com/drtshock/Factions/wiki/lang.yml-file)
