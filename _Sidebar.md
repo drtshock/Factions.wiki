@@ -11,7 +11,7 @@
 * [Faction Warps](https://github.com/drtshock/Factions/wiki/Faction-Warps)
 * [Faction Upgrades](https://github.com/drtshock/Factions/wiki/Faction-Upgrades)
 * [Faction Upgrades](https://github.com/drtshock/Factions/wiki/Faction-Upgrades)
-* [GUI's](https://github.com/drtshock/Factions/wiki/GUI's)
+* [GUI's](https://github.com/drtshock/Factions/wiki/GUIs)
 * [Scoreboard](https://github.com/drtshock/Factions/wiki/Scoreboard)
 ### Developer
 * [Development](https://github.com/drtshock/Factions/wiki/Developer-Help)
