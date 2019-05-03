@@ -19,7 +19,7 @@ they may also have states which depending on the user state it will affect.
 
 Example globals section:
 ```yaml
-ui:
+gui:
   global:
     relation:
       material: WOODEN_SWORD
@@ -65,7 +65,7 @@ Dummies are items that don't serve any purpose than to just be there being 'pret
 _*There is an exception if a dummy is named `back` and the interface has multiple sections it will act as a back button._
 
 ```yaml
-ui:
+gui:
   dummies:
     glass:
       material: BLACK_STAINED_GLASS_PANE
