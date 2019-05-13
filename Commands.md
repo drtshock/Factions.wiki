@@ -1,4 +1,4 @@
-All commands in alphabetical order.
+View all commands of the plugin.
 
 Command | Permission | Meaning
 --- | --- | ---
