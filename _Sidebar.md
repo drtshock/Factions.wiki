@@ -9,8 +9,6 @@
 ### Features
 * [Faction Perms](https://github.com/drtshock/Factions/wiki/Faction-Perms)
 * [Faction Warps](https://github.com/drtshock/Factions/wiki/Faction-Warps)
-* [Faction Upgrades](https://github.com/drtshock/Factions/wiki/Faction-Upgrades)
-* [Faction Upgrades](https://github.com/drtshock/Factions/wiki/Faction-Upgrades)
 * [GUIs](https://github.com/drtshock/Factions/wiki/GUIs)
 * [Scoreboard](https://github.com/drtshock/Factions/wiki/Scoreboard)
 ### Developer
