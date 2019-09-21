@@ -1,3 +1,15 @@
+# This page describes content that only exists in an untested pull request, not in FactionsUUID code.
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+
 Faction Upgrades are upgrades that a Faction can purchase or level up by paying certain amount, these upgrades are for example:
 * Spawner Rate
 * Exp Rate
