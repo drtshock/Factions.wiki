@@ -1,6 +1,7 @@
-# This page describes content that only exists in an untested pull request, not in FactionsUUID code.
-
-
+# This page describes content that only exists in an untested pull request, not in FactionsUUID code. 
+  
+  
+# Again, this page does not describe an active FactionsUUID feature.
   
   
   
