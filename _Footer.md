@@ -1,1 +1,1 @@
-If the wiki doesn't answer your question(s), feel free to join our [Discord server](https://discord.gg/FfAz3eE) for assistance!
+To be honest, I don't know why I'm allowed to edit this page. Support for this plugin can be found if you purchase it tho, check out the spigot/their discord.
