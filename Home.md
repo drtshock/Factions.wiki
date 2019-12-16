@@ -1,3 +1,6 @@
+**ATENTION: This page is editable, don't edit nothing please. Note for the plugin owner.**
+
+
 ![](https://i.imgur.com/CTntpYP.png)
 
 Welcome to the FactionsUUID Wiki, here you will find information on how to install, setup, customize and develop FUUID
@@ -18,5 +21,3 @@ Welcome to the FactionsUUID Wiki, here you will find information on how to insta
 Support is only given by buying the plugin on [Spigot](https://www.spigotmc.org/resources/factionsuuid.1035/.). However, feel free to post bugs and suggestions in the [issues](https://github.com/drtshock/Factions/issues) section!
 
 [![Discord](https://imgur.com/MFRRBn4.png)](https://discord.gg/FfAz3eE)
-
-**ATENTION: This page is editable, don't edit nothing please. Note for the plugin owner.**
