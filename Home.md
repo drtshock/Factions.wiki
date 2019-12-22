@@ -3,7 +3,7 @@
 
 ![](https://i.imgur.com/CTntpYP.png)
 
-Welcome to the FactionsUUID Wiki, here you will find information on how to install, setup, customize and develop FUUID
+Welcome to the FactionsUUID Wiki, here you will find information on how to install, setup, customize and develop FactionsUUID
 
 ***
 
