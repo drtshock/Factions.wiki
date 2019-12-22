@@ -15,7 +15,6 @@
 * [Development](https://github.com/drtshock/Factions/wiki/Developer-Help)
   * [Faction Upgrades](https://github.com/drtshock/Factions/wiki/Faction-Upgrades-API)
 
-:3
 
 ***
 
