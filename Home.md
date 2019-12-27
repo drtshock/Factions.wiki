@@ -1,6 +1,3 @@
-**ATTENTION: This page is editable, don't edit nothing please. Note for the plugin owner.**
-
-
 ![](https://i.imgur.com/CTntpYP.png)
 
 Welcome to the FactionsUUID Wiki, here you will find information on how to install, setup, customize and develop FactionsUUID
