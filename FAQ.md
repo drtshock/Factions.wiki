@@ -1,3 +1,3 @@
 ## Documentation has moved!
 
-### [Click here](https://factions.support/support) to visit the updated documentation
+### [Click here](https://factions.support/help) to visit the updated documentation
